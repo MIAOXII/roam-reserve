@@ -650,3 +650,140 @@ input.glass-input { padding: 8px 6px; font-size: 12px; }
 .hero-btn-white {
   text-shadow: none;
 }
+/*  SPECIAL PRICES SECTION START  */
+.fares-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px 88px;
+}
+
+/* Centered header block */
+.fares-head {
+  max-width: 680px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.fares-title {
+  margin: 6px 0 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 500;
+  line-height: 1.12;
+  color: #ffffff;
+}
+
+/* Responsive card grid: 1 col mobile, 3 cols desktop */
+.fares-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+/* Glass card with arch/capsule silhouette */
+.fare-card {
+  border-radius: 999px 999px 28px 28px;
+  padding: 16px 16px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: rgba(22, 54, 64, 0.42);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.fare-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 171, 69, 0.55);
+}
+
+/* Featured middle card accent */
+.fare-card.is-featured {
+  border-color: rgba(255, 171, 69, 0.38);
+}
+
+/* Cropped image container inside arch */
+.fare-media {
+  width: 100%;
+  height: 256px;
+  border-radius: 999px 999px 24px 24px;
+  overflow: hidden;
+  background: rgba(10, 25, 31, 0.55);
+}
+
+.fare-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Typography hierarchy inside card */
+.fare-route {
+  margin: 16px 0 0;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.fare-city {
+  margin: 4px 0 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.fare-meta {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.fare-price {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffab45;
+}
+
+@media (min-width: 640px) {
+  .fares-section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  .fares-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .fares-section {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+/*  BG READABILITY SCRIM (END OF style.css)  */
+.bg-overlay {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(14, 36, 43, 0.42), transparent 55%),
+    linear-gradient(
+      180deg,
+      rgba(10, 25, 31, 0.48) 0%,
+      rgba(10, 25, 31, 0.62) 55%,
+      rgba(10, 25, 31, 0.78) 100%
+    );
+}
+
+.fare-card {
+  background: rgba(10, 25, 31, 0.56);
+}
+
+/*  SPECIAL PRICES SECTION END  */
+  

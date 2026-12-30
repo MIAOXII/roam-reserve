@@ -153,7 +153,7 @@
   applyCurrency();
 })();
 (() => {
-// ===== HERO SECTION START =====
+// HERO SECTION START 
 const heroDest = document.getElementById("hero-dest");
 const heroIn = document.getElementById("hero-in");
 const heroOut = document.getElementById("hero-out");
@@ -187,5 +187,31 @@ heroOut.min = heroIn.value;
 heroIn.addEventListener("change", () => {
   heroOut.min = heroIn.value;
   if (heroOut.value < heroIn.value) heroOut.value = heroIn.value;});
-// ===== HERO SECTION END =====
+//  HERO SECTION END 
 })();
+//  SPECIAL PRICES SECTION START 
+(() => {
+  // Card click par destination ko flight search bar ke "To" input mein bhar deta hai
+  const fareCards = Array.from(document.querySelectorAll(".fare-card"));
+  const toCityInput = document.getElementById("to-city");
+
+  fareCards.forEach((card) => {
+    card.style.cursor = "pointer";
+    card.addEventListener("click", () => {
+      const city = card.querySelector(".fare-city")?.textContent?.trim();
+      const route = card.querySelector(".fare-route")?.textContent?.trim() || "";
+      const fromPart = route.split("–")[0]?.trim();
+
+      if (toCityInput && city) {
+        toCityInput.value = city;
+      }
+      const fromCityInput = document.getElementById("from-city");
+      if (fromCityInput && fromPart) {
+        fromCityInput.value = fromPart;
+      }
+
+      document.getElementById("search-flights")?.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  });
+})();
+// SPECIAL PRICES SECTION END 
