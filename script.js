@@ -1,0 +1,154 @@
+/* Roam Reserve — Navbar, Drawer & PKR/USD Select Dropdown
+   Author: Miaoxii (https://miaoxii.vercel.app)*/
+
+// IIFE (Immediately Invoked Function Expression) taake variables global scope mein leak na hon
+(() => {
+  // Mobile hamburger button, drawer aur desktop nav links collect kiye ja rahe hain
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileNav = document.getElementById("mobile-nav");
+  const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+
+  // Currency dropdown button, menu aur PKR/USD options
+  const currencyBtn = document.getElementById("currency-btn");
+  const currencyMenu = document.getElementById("currency-menu");
+  const currencyOptions = Array.from(document.querySelectorAll(".currency-option"));
+
+  // Desktop aur mobile dono Sign In buttons (null/undefined filter out karke)
+  const signInButtons = [
+    document.getElementById("signin-btn"),
+    document.getElementById("mobile-signin-btn"),
+  ].filter(Boolean);
+
+  // Demo exchange rate aur saved currency preference (default: PKR)
+  const USD_TO_PKR = 278;
+  let currency = localStorage.getItem("roam_currency") || "PKR";
+
+  // Currency dropdown band karta hai aur accessibility state reset karta hai
+  function closeCurrencyMenu() {
+    if (!currencyMenu) return;
+    currencyMenu.hidden = true;
+    currencyBtn?.setAttribute("aria-expanded", "false");
+  }
+
+  // Selected currency ko UI, prices aur baqi modules par apply karta hai
+  function applyCurrency() {
+    // Button ka text PKR ya USD update karo
+    if (currencyBtn) {
+      currencyBtn.textContent = currency;
+    }
+
+    // Active option par selected styling toggle karo
+    currencyOptions.forEach((opt) => {
+      const code = opt.getAttribute("data-currency");
+      opt.classList.toggle("is-selected", code === currency);
+    });
+
+    // Jin elements par data-price-usd hai, unki price convert aur format karo
+    document.querySelectorAll("[data-price-usd]").forEach((el) => {
+      const usd = Number(el.getAttribute("data-price-usd"));
+      if (Number.isNaN(usd)) return;
+      el.textContent =
+        currency === "PKR"
+          ? `PKR ${Math.round(usd * USD_TO_PKR).toLocaleString()}`
+          : `$${usd.toLocaleString()}`;
+    });
+
+    // Global event dispatch taake itinerary/packages bhi currency change sun sakein
+    document.dispatchEvent(
+      new CustomEvent("roam:currency-change", { detail: { currency, rate: USD_TO_PKR } })
+    );
+  }
+
+  // Currency dropdown toggle (stopPropagation taake document click isay foran band na kare)
+  currencyBtn?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (!currencyMenu) return;
+    const willOpen = currencyMenu.hidden;
+    currencyMenu.hidden = !willOpen;
+    currencyBtn.setAttribute("aria-expanded", String(willOpen));
+  });
+
+  // Currency option click par state save, UI update aur menu close
+  currencyOptions.forEach((opt) => {
+    opt.addEventListener("click", () => {
+      const next = opt.getAttribute("data-currency");
+      if (next === "PKR" || next === "USD") {
+        currency = next;
+        localStorage.setItem("roam_currency", currency);
+        applyCurrency();
+      }
+      closeCurrencyMenu();
+    });
+  });
+
+  // Mobile drawer band karta hai aur hamburger icon wapas ☰ kar deta hai
+  function closeMobileNav() {
+    if (!mobileNav) return;
+    mobileNav.hidden = true;
+    menuBtn?.setAttribute("aria-expanded", "false");
+    if (menuBtn) menuBtn.textContent = "☰";
+  }
+
+  // Mobile hamburger button se drawer open/close aur icon swap (☰ / ✕)
+  menuBtn?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (!mobileNav) return;
+    const willOpen = mobileNav.hidden;
+    mobileNav.hidden = !willOpen;
+    menuBtn.setAttribute("aria-expanded", String(willOpen));
+    menuBtn.textContent = willOpen ? "✕" : "☰";
+  });
+
+  // Mobile drawer ke kisi link par click ho to drawer auto-close ho jaye
+  mobileNav?.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeMobileNav);
+  });
+
+  // Bahar (outside) click karne par open currency menu ya mobile drawer band karo
+  document.addEventListener("click", (e) => {
+    const target = e.target;
+    if (!(target instanceof Node)) return;
+
+    if (currencyMenu && !currencyMenu.hidden && !currencyMenu.contains(target) && target !== currencyBtn) {
+      closeCurrencyMenu();
+    }
+
+    if (mobileNav && !mobileNav.hidden && !mobileNav.contains(target) && target !== menuBtn) {
+      closeMobileNav();
+    }
+  });
+
+  // Desktop width (>= 900px) par jaane par mobile drawer khula na rahe
+  window.addEventListener("resize", () => {
+    if (window.innerWidth >= 900) closeMobileNav();
+  });
+
+  // Current URL hash ke mutabiq active nav link highlight karta hai
+  function syncActiveNav() {
+    const currentHash = window.location.hash || "#top";
+    navLinks.forEach((link) => {
+      link.classList.toggle("active", link.getAttribute("href") === currentHash);
+    });
+  }
+
+  // Hash change aur direct link click par active state sync rakho
+  window.addEventListener("hashchange", syncActiveNav);
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.forEach((item) => item.classList.remove("active"));
+      link.classList.add("active");
+    });
+  });
+
+  // Sign In click par open menus band karke custom roam:signin event fire karo
+  signInButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      closeMobileNav();
+      closeCurrencyMenu();
+      document.dispatchEvent(new CustomEvent("roam:signin"));
+    });
+  });
+
+  // Initial load par saved/default currency apply karo
+  applyCurrency();
+})();

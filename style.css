@@ -1,0 +1,349 @@
+/* Roam Reserve — Header, Navbar, Currency Dropdown & Hero BG
+   Author: Miaoxii (https://miaoxii.vercel.app) */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #0e242b;
+  color: #ffffff;
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+/* Misty pine cabin background (page-wide) */
+.bg-image {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-color: #0e242b;
+  background-image: url("https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=2000&q=85");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: saturate(0.95) brightness(0.72);
+}
+
+.bg-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(61, 133, 153, 0.25), transparent 55%),
+    linear-gradient(180deg, rgba(14, 36, 43, 0.58) 0%, rgba(10, 25, 31, 0.76) 100%);
+}
+
+/* Hero section background image */
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #0e242b;
+  background-image:
+    linear-gradient(180deg, rgba(10, 25, 31, 0.45) 0%, rgba(14, 36, 43, 0.35) 55%, rgba(10, 25, 31, 0.78) 100%),
+    url("https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=2000&q=85");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Fixed header */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: 10px 12px 0;
+}
+
+.glass-box {
+  background: rgba(14, 36, 43, 0.56);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.nav-bar {
+  max-width: 1280px;
+  margin: 0 auto;
+  border-radius: 9999px;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Brand */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #ffffff;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: rgba(22, 54, 64, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 26px;
+  height: 26px;
+  display: block;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.brand-tag {
+  margin-top: 2px;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #ffab45;
+}
+
+/* Desktop nav links */
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 12px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffab45;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Right actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+/* Currency select dropdown */
+.currency-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.currency-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffab45;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 171, 69, 0.35);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.currency-btn::after {
+  content: "▾";
+  font-size: 10px;
+  opacity: 0.85;
+}
+
+.currency-btn:hover {
+  background: rgba(255, 171, 69, 0.18);
+}
+
+.currency-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 112px;
+  padding: 6px;
+  border-radius: 16px;
+  background: rgba(10, 25, 31, 0.94);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 60;
+}
+
+.currency-menu[hidden] {
+  display: none;
+}
+
+.currency-option {
+  width: 100%;
+  text-align: left;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.currency-option:hover,
+.currency-option.is-selected {
+  background: rgba(255, 171, 69, 0.18);
+  color: #ffab45;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 9999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.btn-gold {
+  background: #ffab45;
+  color: #0a191f;
+  border: 1px solid transparent;
+}
+
+.btn-gold:hover {
+  background: #ffffff;
+  color: #0e242b;
+}
+
+/* Mobile hamburger */
+.menu-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Mobile drawer */
+.mobile-nav {
+  max-width: 1280px;
+  margin: 8px auto 0;
+  border-radius: 24px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobile-nav[hidden] {
+  display: none;
+}
+
+.mobile-link {
+  color: rgba(255, 255, 255, 0.94);
+  text-decoration: none;
+  font-size: 14px;
+  padding: 11px 14px;
+  border-radius: 14px;
+}
+
+.mobile-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffab45;
+}
+
+.mobile-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Mobile (< 900px): sirf Logo + PKR dropdown + Hamburger top bar mein */
+@media (max-width: 899px) {
+  .desktop-only-cta {
+    display: none;
+  }
+}
+
+/* Laptop / Desktop (>= 900px): full navbar */
+@media (min-width: 900px) {
+  .site-header {
+    padding: 12px 16px 0;
+  }
+
+  .nav-bar {
+    padding: 10px 18px;
+    gap: 14px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: none;
+  }
+}

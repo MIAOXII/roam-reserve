@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roam Reserve — Full Service Travel, Flights, Hotels, Packages & Trip Planning Platform</title>
+  <meta name="description" content="Roam Reserve is a travel agency web platform designed and developed by Miaoxii for booking ready packages, flights, and hotels or planning full custom trips." />
+  <meta name="author" content="Miaoxii" />
+  <meta name="creator" content="Miaoxii" />
+  <link rel="author" href="https://miaoxii.vercel.app" />
+  <link rel="canonical" href="https://roamreserve.vercel.app" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Roam Reserve" />
+  <meta property="og:title" content="Roam Reserve — A Smarter Way to Plan Every Journey" />
+  <meta property="og:url" content="https://miaoxii.vercel.app" />
+  <meta name="twitter:creator" content="@miaoxii" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Roam Reserve",
+      "url": "https://miaoxii.vercel.app",
+      "author": {
+        "@type": "Person",
+        "name": "Miaoxii",
+        "url": "https://miaoxii.vercel.app"
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body id="top">
+  <!-- Background image -->
+  <div class="bg-image" aria-hidden="true"></div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <!-- Header & Navbar -->
+  <header class="site-header" role="banner">
+    <div class="nav-bar glass-box">
+      <a href="#top" class="brand" aria-label="Roam Reserve Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+            <path d="M136 214 L256 108 L376 214" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+            <rect x="222" y="184" width="68" height="76" rx="10" fill="#ffab45" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">roam</span>
+          <span class="brand-tag">RESERVE</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#top" class="nav-link active">Home</a>
+        <a href="#flights" class="nav-link">Flights</a>
+        <a href="#hotels" class="nav-link">Hotels</a>
+        <a href="#umrah" class="nav-link">Umrah</a>
+        <a href="#special-prices" class="nav-link">Special Prices</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="currency-wrap">
+          <button
+            type="button"
+            id="currency-btn"
+            class="currency-btn"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-controls="currency-menu"
+          >
+            PKR
+          </button>
+          <div id="currency-menu" class="currency-menu" role="listbox" aria-label="Select currency" hidden>
+            <button type="button" class="currency-option is-selected" role="option" data-currency="PKR">PKR</button>
+            <button type="button" class="currency-option" role="option" data-currency="USD">USD</button>
+          </div>
+        </div>
+        <button type="button" id="signin-btn" class="btn btn-outline desktop-only-cta">Sign In</button>
+        <a href="#plan-trip" class="btn btn-gold desktop-only-cta">Plan Your Trip</a>
+        <button
+          type="button"
+          id="menu-btn"
+          class="menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav glass-box" aria-label="Mobile Navigation" hidden>
+      <a href="#top" class="mobile-link">Home</a>
+      <a href="#flights" class="mobile-link">Flights</a>
+      <a href="#hotels" class="mobile-link">Hotels</a>
+      <a href="#umrah" class="mobile-link">Umrah</a>
+      <a href="#special-prices" class="mobile-link">Special Prices</a>
+      <div class="mobile-actions">
+        <button type="button" id="mobile-signin-btn" class="btn btn-outline">Sign In</button>
+        <a href="#plan-trip" class="btn btn-gold">Plan Your Trip</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero section background image container -->
+  <section class="hero-section" aria-hidden="true"></section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
