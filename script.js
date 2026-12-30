@@ -152,3 +152,40 @@
   // Initial load par saved/default currency apply karo
   applyCurrency();
 })();
+(() => {
+// ===== HERO SECTION START =====
+const heroDest = document.getElementById("hero-dest");
+const heroIn = document.getElementById("hero-in");
+const heroOut = document.getElementById("hero-out");
+let travellers = 2;
+
+// Destination ya travellers badalne par title aur price update
+function updateHero() {
+  const name = heroDest.options[heroDest.selectedIndex].text.split(",")[0];
+  document.getElementById("hero-dest-title").textContent = `${name} Sanctuary`;
+  document.getElementById("hero-count").textContent = travellers;
+  document.getElementById("hero-guests").textContent = `${travellers} guests`;
+  document.getElementById("hero-price").setAttribute("data-price-usd", Number(heroDest.value) * travellers);
+  const usd = Number(heroDest.value) * travellers;
+  const isUsd = document.getElementById("currency-btn").textContent.trim() === "USD";
+  document.getElementById("hero-price").textContent = isUsd
+    ? `$${usd.toLocaleString()}`
+    : `PKR ${(usd * 278).toLocaleString()}`;
+}
+
+heroDest.addEventListener("change", updateHero);
+document.getElementById("hero-minus").addEventListener("click", () => {
+  if (travellers > 1) { travellers--; updateHero(); }
+});
+document.getElementById("hero-plus").addEventListener("click", () => {
+  travellers++;
+  updateHero();
+});
+
+// Check-out, check-in se pehle na ho
+heroOut.min = heroIn.value;
+heroIn.addEventListener("change", () => {
+  heroOut.min = heroIn.value;
+  if (heroOut.value < heroIn.value) heroOut.value = heroIn.value;});
+// ===== HERO SECTION END =====
+})();

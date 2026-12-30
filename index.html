@@ -109,9 +109,80 @@
     </nav>
   </header>
 
-  <!-- Hero section background image container -->
-  <section class="hero-section" aria-hidden="true"></section>
+  <!-- HERO SECTION START -->
+  <main class="hero-section">
+    <section class="hero-shell">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="hero-pill glass-light">
+            <span class="hero-star">★ 4.7</span>
+            <span class="hero-muted">from 1,800+ curated journeys</span>
+          </div>
+          <h1 class="hero-title">Plan Your<br />Whole Trip<br /><em>In One Place</em></h1>
+          <p class="hero-text">Book flights, hotels and transport together, with a day-by-day plan for your trip. Pick a ready package or build your own.</p>
+          <div class="hero-buttons">
+            <a href="#packages" class="hero-btn hero-btn-white">View Tour Packages</a>
+            <a href="#plan-trip" class="hero-btn glass-light">Plan Your Own Trip →</a>
+          </div>
+        </div>
 
+        <div class="hero-card glass-deep">
+          <div class="card-head">
+            <div>
+              <div class="card-eyebrow">Quick Trip Estimate</div>
+              <h3 class="card-title" id="hero-dest-title">Hunza Valley Sanctuary</h3>
+            </div>
+            <span class="card-status">● Available</span>
+          </div>
+
+          <div class="card-fields">
+            <div>
+              <label class="card-label" for="hero-dest">Destination</label>
+              <select id="hero-dest" class="glass-input">
+                <option value="359">Hunza Valley, Pakistan</option>
+                <option value="420">Skardu &amp; Deosai, Pakistan</option>
+                <option value="890">Cappadocia, Turkey</option>
+                <option value="760">Ubud &amp; Bali, Indonesia</option>
+                <option value="1450">Swiss Alps, Switzerland</option>
+                <option value="1290">Kyoto, Japan</option>
+                <option value="1180">Santorini, Greece</option>
+                <option value="680">Dubai Marina, UAE</option>
+              </select>
+            </div>
+            <div class="card-dates">
+              <div>
+                <label class="card-label" for="hero-in">Check-in</label>
+                <input type="date" id="hero-in" class="glass-input" value="2027-02-11" />
+              </div>
+              <div>
+                <label class="card-label" for="hero-out">Check-out</label>
+                <input type="date" id="hero-out" class="glass-input" value="2027-02-16" />
+              </div>
+            </div>
+            <div class="card-travellers glass-light">
+              <span>Travellers</span>
+              <div class="stepper">
+                <button type="button" class="step-btn glass-light" id="hero-minus" aria-label="Remove traveller">−</button>
+                <strong id="hero-count">2</strong>
+                <button type="button" class="step-btn glass-light" id="hero-plus" aria-label="Add traveller">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-total">
+            <div>
+              <span class="card-price" id="hero-price" data-price-usd="718">PKR 199,604</span>
+              <span class="hero-muted"> / 5 nights est.</span>
+            </div>
+            <span class="hero-muted card-guests" id="hero-guests">2 guests</span>
+          </div>
+
+          <a href="#plan-trip" class="hero-btn hero-btn-white card-reserve">Reserve This Trip</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- HERO SECTION END -->
   <script src="./script.js"></script>
 </body>
 </html>
