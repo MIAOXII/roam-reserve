@@ -787,3 +787,240 @@ input.glass-input { padding: 8px 6px; font-size: 12px; }
 
 /*  SPECIAL PRICES SECTION END  */
   
+/*  FOOTER START */
+.pro-footer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+}
+
+.pro-footer-shell {
+  border-radius: 30px;
+  padding: 32px 24px 24px;
+  background: rgba(10, 25, 31, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.38);
+}
+
+.pro-footer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.pro-brand-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 44ch;
+}
+
+.pro-brand-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.pro-newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pro-newsletter-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #ffab45;
+}
+
+.pro-newsletter-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pro-newsletter-input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(22, 54, 64, 0.55);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13.5px;
+}
+
+.pro-newsletter-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.pro-newsletter-input:focus {
+  outline: none;
+  border-color: #ffab45;
+}
+
+.pro-newsletter-btn {
+  height: 44px;
+  padding: 0 22px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pro-newsletter-status {
+  margin: 0;
+  min-height: 16px;
+  font-size: 12px;
+  color: #6ee7b7;
+}
+
+.pro-footer-grid {
+  padding: 28px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.pro-col-title {
+  margin: 0 0 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.56);
+}
+
+.pro-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.pro-links a {
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.pro-links a:hover {
+  color: #ffab45;
+}
+
+.pro-rate-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 2px;
+  padding: 5px 11px;
+  width: fit-content;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffab45;
+  background: rgba(255, 171, 69, 0.12);
+  border: 1px solid rgba(255, 171, 69, 0.28);
+}
+
+.pro-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: #6ee7b7;
+}
+
+.pro-footer-bottom {
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.pro-legal,
+.pro-author {
+  margin: 0;
+}
+
+.pro-author a {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pro-author a:hover {
+  color: #ffab45;
+}
+
+@media (min-width: 640px) {
+  .pro-footer {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .pro-footer-shell {
+    padding: 36px 32px 26px;
+  }
+
+  .pro-newsletter-bar {
+    flex-direction: row;
+  }
+
+  .pro-newsletter-btn {
+    flex-shrink: 0;
+  }
+}
+
+@media (min-width: 900px) {
+  .pro-footer-top {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+  }
+
+  .pro-footer-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .pro-footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pro-footer {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+/* Fix long email overflow inside mobile footer card */
+.pro-footer-shell,
+.pro-col,
+.pro-links,
+.pro-links li,
+.pro-links a {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.pro-contact a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+
+
+/*  FOOTER END */

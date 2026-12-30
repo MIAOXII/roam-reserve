@@ -215,3 +215,25 @@ heroIn.addEventListener("change", () => {
   });
 })();
 // SPECIAL PRICES SECTION END 
+//  FOOTER START 
+(() => {
+  const form = document.getElementById("footer-alert-form");
+  const email = document.getElementById("footer-email");
+  const status = document.getElementById("footer-alert-status");
+  const rateLabel = document.getElementById("footer-rate-label");
+
+  form?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const val = email?.value.trim();
+    if (!val || !status) return;
+    status.textContent = `Subscribed ${val} for seasonal fare drops.`;
+    form.reset();
+  });
+
+  document.addEventListener("roam:currency-change", (e) => {
+    if (!rateLabel) return;
+    const { currency = "PKR", rate = 278 } = e.detail || {};
+    rateLabel.textContent = currency === "PKR" ? `1 USD = ${rate} PKR` : "USD base pricing";
+  });
+})();
+// FOOTER END
