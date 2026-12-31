@@ -1,0 +1,18 @@
+<main class="page-main" id="pk-root" data-type="tour">
+  <div class="page-hero">
+    <div class="card-eyebrow">Tour Packages</div>
+    <h1>Ready-made tours with flights and hotels</h1>
+    <p>Choose a date, a time of day and the number of travellers. Compare sample departures, trip duration and inclusions before choosing a package.</p>
+  </div>
+  <form class="panel glass" id="pk-form" style="margin-top:18px">
+    <div class="form-grid">
+      <div class="field"><label for="pk-dest">Destination</label><select id="pk-dest"></select></div>
+      <div class="field"><label for="pk-date">Departure date</label><input type="date" id="pk-date" required /></div>
+      <div class="field"><label for="pk-slot">Time of day</label><select id="pk-slot"></select></div>
+      <div class="field"><label for="pk-pax">Travellers</label><input type="number" id="pk-pax" min="1" max="12" value="2" /></div>
+      <button type="submit" class="btn btn-gold btn-lg">Find packages</button>
+    </div>
+  </form>
+  <h2 class="section-title" id="pk-head" style="font-size:20px;margin-top:18px"></h2>
+  <div id="pk-results"></div>
+</main>

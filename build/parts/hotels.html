@@ -1,0 +1,19 @@
+<main class="page-main">
+  <div class="page-hero">
+    <div class="card-eyebrow">Hotels</div>
+    <h1>Stays available in every destination</h1>
+    <p>Pick a city and your nights. Compare sample stays for your dates, then open a property to review its full details before adding it.</p>
+  </div>
+  <form class="panel glass" id="hotel-form" style="margin-top:18px">
+    <div class="form-grid">
+      <div class="field"><label for="h-dest">Destination</label><select id="h-dest"></select></div>
+      <div class="field"><label for="h-in">Check-in</label><input type="date" id="h-in" required /></div>
+      <div class="field"><label for="h-out">Check-out</label><input type="date" id="h-out" required /></div>
+      <div class="field"><label for="h-guests">Guests</label><input type="number" id="h-guests" min="1" max="12" value="2" /></div>
+      <div class="field"><label for="h-rooms">Rooms</label><input type="number" id="h-rooms" min="1" max="6" value="1" /></div>
+      <button type="submit" class="btn btn-gold btn-lg">Search stays</button>
+    </div>
+  </form>
+  <h2 class="section-title" id="h-head" style="font-size:20px;margin-top:18px"></h2>
+  <div class="list" id="h-results"></div>
+</main>

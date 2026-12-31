@@ -1,0 +1,33 @@
+<main class="page-main" id="co-root">
+  <div class="page-hero">
+    <div class="card-eyebrow">Checkout</div>
+    <h1>Review your trip</h1>
+    <p>Review the items you selected, check the estimated total and submit the demo booking flow.</p>
+  </div>
+  <div class="grid-2" style="margin-top:18px">
+    <section class="panel glass" id="co-items-wrap">
+      <h2 class="section-title" style="font-size:20px">Your items (<span id="co-count">0</span>)</h2>
+      <div id="co-items"></div>
+      <div class="kv" style="margin-top:12px"><span>Total</span><span class="total-big" id="co-total">—</span></div>
+    </section>
+    <section class="panel glass">
+      <div id="co-done" class="is-hidden">
+        <h2 class="section-title" style="font-size:22px">Demo request recorded</h2>
+        <p class="muted">These are local demo references only. No supplier reservation or payment was made.</p>
+        <div id="co-done-refs" class="tags" style="margin:12px 0"></div>
+        <a class="btn btn-gold" href="dashboard.html">View my bookings</a>
+      </div>
+      <form id="co-form" novalidate>
+        <h2 class="section-title" style="font-size:20px">Passenger details</h2>
+        <div class="form-grid">
+          <div class="field" style="grid-column:1/-1"><label for="co-name">Full name (as on passport)</label><input type="text" id="co-name" required /></div>
+          <div class="field"><label for="co-email">Email</label><input type="email" id="co-email" readonly /></div>
+          <div class="field"><label for="co-phone">Phone (WhatsApp)</label><input type="tel" id="co-phone" required placeholder="+92 300 0000000" /></div>
+        </div>
+        <div class="notice" style="margin:16px 0">Demo checkout: no real payment is taken. Connect a payment gateway before going live.</div>
+        <button type="submit" class="btn btn-gold btn-block btn-lg" id="co-pay">Submit demo request</button>
+        <div class="form-msg" id="co-msg"></div>
+      </form>
+    </section>
+  </div>
+</main>

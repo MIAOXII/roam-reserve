@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Roam Reserve — Travel Planning Concept by Miaoxii</title>
+  <meta name="description" content="Roam Reserve is a frontend travel-booking concept for destinations, flights, hotels and tour packages. Designed and developed by Miaoxii." />
+  <meta name="keywords" content="about Roam Reserve, Miaoxii, travel platform Pakistan" />
+  <meta name="author" content="Miaoxii" />
+  <meta name="creator" content="Miaoxii" />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#0e242b" />
+  <link rel="canonical" href="https://roamreserve.vercel.app/about.html" />
+  <link rel="author" href="https://miaoxii.vercel.app" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Roam Reserve" />
+  <meta property="og:title" content="About Roam Reserve — Travel Planning Concept by Miaoxii" />
+  <meta property="og:description" content="Roam Reserve is a frontend travel-booking concept for destinations, flights, hotels and tour packages. Designed and developed by Miaoxii." />
+  <meta property="og:url" content="https://roamreserve.vercel.app/about.html" />
+  <meta property="og:image" content="https://roamreserve.vercel.app/assets/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Roam Reserve — Every journey, thoughtfully planned. Designed by Miaoxii." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About Roam Reserve — Travel Planning Concept by Miaoxii" />
+  <meta name="twitter:description" content="Roam Reserve is a frontend travel-booking concept for destinations, flights, hotels and tour packages. Designed and developed by Miaoxii." />
+  <meta name="twitter:creator" content="@miaoxii" />
+  <meta name="twitter:image" content="https://roamreserve.vercel.app/assets/img/og-image.png" />
+  <meta name="twitter:image:alt" content="Roam Reserve travel planning concept by Miaoxii" />
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "About Roam Reserve — Travel Planning Concept by Miaoxii", "url": "https://roamreserve.vercel.app/about.html", "description": "Roam Reserve is a frontend travel-booking concept for destinations, flights, hotels and tour packages. Designed and developed by Miaoxii.", "author": {"@type": "Person", "name": "Miaoxii", "url": "https://miaoxii.vercel.app"}, "publisher": {"@type": "Organization", "name": "Roam Reserve", "url": "https://roamreserve.vercel.app"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://roamreserve.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://roamreserve.vercel.app/about.html"}]}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/app.css" />
+</head>
+<body id="top">
+  <div class="bg-image" aria-hidden="true"></div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+<header class="site-header" role="banner">
+    <div class="nav-bar glass-box">
+      <a href="index.html" class="brand" aria-label="Roam Reserve Home"><span class="brand-mark" aria-hidden="true"><svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M136 214 L256 108 L376 214" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" /><rect x="222" y="184" width="68" height="76" rx="10" fill="#ffab45" /></svg></span><span class="brand-text"><span class="brand-name">roam</span><span class="brand-tag">RESERVE</span></span></a>
+      <nav class="nav-links" aria-label="Primary Navigation"><a href="flights.html" class="nav-link">Flights</a><a href="hotels.html" class="nav-link">Hotels</a><a href="packages.html" class="nav-link">Packages</a><a href="destinations.html" class="nav-link">Destinations</a></nav>
+      <div class="nav-actions">
+        <div class="currency-wrap">
+          <button type="button" id="currency-btn" class="currency-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="currency-menu">PKR</button>
+          <div id="currency-menu" class="currency-menu" role="listbox" aria-label="Select currency" hidden>
+            <button type="button" class="currency-option" role="option" data-currency="PKR">PKR</button>
+            <button type="button" class="currency-option" role="option" data-currency="USD">USD</button>
+          </div>
+        </div>
+        <a href="signin.html" id="account-btn" data-account class="btn btn-outline desktop-only-cta">Sign In / Join</a>
+        <a href="checkout.html" class="cart-link" aria-label="Cart">Cart<span id="cart-count">0</span></a>
+        <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav glass-box" aria-label="Mobile Navigation" hidden>
+      <a href="flights.html" class="mobile-link">Flights</a><a href="hotels.html" class="mobile-link">Hotels</a><a href="packages.html" class="mobile-link">Packages</a><a href="destinations.html" class="mobile-link">Destinations</a>
+      <div class="mobile-actions">
+        <a href="signin.html" data-account class="btn btn-outline">Sign In / Create Account</a>
+      </div>
+    </nav>
+  </header>
+<main class="page-main legal">
+  <div class="page-hero">
+    <div class="card-eyebrow">About Roam Reserve</div>
+    <h1>A travel planning concept designed around clearer journeys</h1>
+    <p>Roam Reserve is a frontend travel-booking concept that brings destinations, flights, hotels and tour packages into one interface.</p>
+  </div>
+  <section class="panel glass" style="margin-top:18px">
+    <h2 class="section-title" style="font-size:22px">What we do</h2>
+    <p>We bring destinations, flights, hotels and tour packages together in one clear experience. The current project uses illustrative sample data. It is not connected to live travel suppliers, a real agency desk or payment processing.</p>
+    <h2 class="section-title" style="font-size:22px;margin-top:18px">Project credits</h2>
+    <p>Designed and developed by <a href="https://miaoxii.vercel.app" rel="author noopener" target="_blank">Miaoxii</a>.</p>
+  </section>
+  <p class="muted">Designed and developed by <a href="https://miaoxii.vercel.app" rel="author noopener" target="_blank">Miaoxii</a>.</p>
+</main>
+
+
+<footer id="footer" class="pro-footer" role="contentinfo">
+    <div class="pro-footer-shell glass-box">
+      <div class="pro-footer-top">
+        <div class="pro-brand-col">
+          <a href="index.html" class="brand" aria-label="Roam Reserve Home"><span class="brand-mark" aria-hidden="true"><svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M136 214 L256 108 L376 214" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" /><rect x="222" y="184" width="68" height="76" rx="10" fill="#ffab45" /></svg></span><span class="brand-text"><span class="brand-name">roam</span><span class="brand-tag">RESERVE</span></span></a>
+          <p class="pro-brand-desc">A considered way to explore destinations, compare flights and hotels, and discover tour packages.</p>
+        </div>
+        <form id="footer-alert-form" class="pro-newsletter" aria-label="Seasonal fare updates">
+          <label for="footer-email" class="pro-newsletter-label">Seasonal Fare Updates</label>
+          <div class="pro-newsletter-bar">
+            <input id="footer-email" type="email" required placeholder="Enter email for fare drops" class="pro-newsletter-input" />
+            <button type="submit" class="btn btn-gold pro-newsletter-btn">Subscribe</button>
+          </div>
+          <p id="footer-alert-status" class="pro-newsletter-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="pro-footer-grid">
+        <div class="pro-col"><h3 class="pro-col-title">Platform</h3><ul class="pro-links"><li><a href="index.html">Home</a></li><li><a href="flights.html">Flights</a></li><li><a href="hotels.html">Hotels</a></li><li><a href="packages.html">Packages</a></li><li><a href="destinations.html">Destinations</a></li></ul></div>
+        <div class="pro-col"><h3 class="pro-col-title">Destinations</h3><ul class="pro-links"><li><a href="destinations.html">Pakistan</a></li><li><a href="destinations.html">Turkey</a></li><li><a href="destinations.html">United Arab Emirates</a></li><li><a href="destinations.html">Asia & Europe</a></li></ul></div>
+        <div class="pro-col"><h3 class="pro-col-title">Support & Legal</h3><ul class="pro-links"><li><a href="contact.html">Contact</a></li><li><a href="about.html">About</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
+        <div class="pro-col">
+          <h3 class="pro-col-title">Agency Desk</h3>
+          <ul class="pro-links pro-contact">
+            <li>Karachi, Pakistan</li>
+            <li><a href="mailto:concierge@roamreserve.demo">concierge@roamreserve.demo</a></li>
+            <li class="pro-rate-pill"><span class="pro-dot" aria-hidden="true"></span><span id="footer-rate-label">1 USD = 278 PKR</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pro-footer-bottom">
+        <p class="pro-legal">© 2026 Roam Reserve. Fare and stay prices are estimates until checkout.</p>
+        <p class="pro-author">Designed &amp; developed by <a href="https://miaoxii.vercel.app" rel="author noopener" target="_blank">Miaoxii</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

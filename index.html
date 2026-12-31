@@ -3,343 +3,271 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Roam Reserve — Full Service Travel, Flights, Hotels, Packages & Trip Planning Platform</title>
-  <meta name="description" content="Roam Reserve is a travel agency web platform designed and developed by Miaoxii for booking ready packages, flights, and hotels or planning full custom trips." />
+  <title>Roam Reserve — Flights, Hotels, Tour Packages &amp; Destinations</title>
+  <meta name="description" content="Explore destinations, compare sample flights and hotels, and discover tour packages in one place. A travel booking website concept designed and developed by Miaoxii." />
+  <meta name="keywords" content="travel agency Pakistan, book flights Karachi Lahore Islamabad, hotels Dubai Istanbul, tour packages Hunza Skardu, travel destinations" />
   <meta name="author" content="Miaoxii" />
   <meta name="creator" content="Miaoxii" />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#0e242b" />
+  <link rel="canonical" href="https://roamreserve.vercel.app/" />
   <link rel="author" href="https://miaoxii.vercel.app" />
-  <link rel="canonical" href="https://roamreserve.vercel.app" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Roam Reserve" />
-  <meta property="og:title" content="Roam Reserve — A Smarter Way to Plan Every Journey" />
-  <meta property="og:url" content="https://miaoxii.vercel.app" />
+  <meta property="og:title" content="Roam Reserve — Flights, Hotels, Tour Packages &amp; Destinations" />
+  <meta property="og:description" content="Explore destinations, compare sample flights and hotels, and discover tour packages in one place. A travel booking website concept designed and developed by Miaoxii." />
+  <meta property="og:url" content="https://roamreserve.vercel.app/" />
+  <meta property="og:image" content="https://roamreserve.vercel.app/assets/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Roam Reserve — Every journey, thoughtfully planned. Designed by Miaoxii." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Roam Reserve — Flights, Hotels, Tour Packages &amp; Destinations" />
+  <meta name="twitter:description" content="Explore destinations, compare sample flights and hotels, and discover tour packages in one place. A travel booking website concept designed and developed by Miaoxii." />
   <meta name="twitter:creator" content="@miaoxii" />
+  <meta name="twitter:image" content="https://roamreserve.vercel.app/assets/img/og-image.png" />
+  <meta name="twitter:image:alt" content="Roam Reserve travel planning concept by Miaoxii" />
 
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Roam Reserve",
-      "url": "https://miaoxii.vercel.app",
-      "author": {
-        "@type": "Person",
-        "name": "Miaoxii",
-        "url": "https://miaoxii.vercel.app"
-      }
-    }
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Roam Reserve — Flights, Hotels, Tour Packages & Destinations", "url": "https://roamreserve.vercel.app/", "description": "Explore destinations, compare sample flights and hotels, and discover tour packages in one place. A travel booking website concept designed and developed by Miaoxii.", "author": {"@type": "Person", "name": "Miaoxii", "url": "https://miaoxii.vercel.app"}, "publisher": {"@type": "Organization", "name": "Roam Reserve", "url": "https://roamreserve.vercel.app"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Roam Reserve", "url": "https://roamreserve.vercel.app", "description": "A travel booking website concept designed and developed by Miaoxii.", "founder": {"@type": "Person", "name": "Miaoxii", "url": "https://miaoxii.vercel.app"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Roam Reserve", "url": "https://roamreserve.vercel.app"}</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/app.css" />
 </head>
 <body id="top">
-  <!-- Background image -->
   <div class="bg-image" aria-hidden="true"></div>
   <div class="bg-overlay" aria-hidden="true"></div>
-
-  <!-- Header & Navbar -->
-  <header class="site-header" role="banner">
+<header class="site-header" role="banner">
     <div class="nav-bar glass-box">
-      <a href="#top" class="brand" aria-label="Roam Reserve Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-            <path d="M136 214 L256 108 L376 214" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
-            <rect x="222" y="184" width="68" height="76" rx="10" fill="#ffab45" />
-          </svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">roam</span>
-          <span class="brand-tag">RESERVE</span>
-        </span>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#top" class="nav-link active">Home</a>
-        <a href="#flights" class="nav-link">Flights</a>
-        <a href="#hotels" class="nav-link">Hotels</a>
-        <a href="#umrah" class="nav-link">Umrah</a>
-        <a href="#special-prices" class="nav-link">Special Prices</a>
-      </nav>
-
+      <a href="index.html" class="brand" aria-label="Roam Reserve Home"><span class="brand-mark" aria-hidden="true"><svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M136 214 L256 108 L376 214" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" /><rect x="222" y="184" width="68" height="76" rx="10" fill="#ffab45" /></svg></span><span class="brand-text"><span class="brand-name">roam</span><span class="brand-tag">RESERVE</span></span></a>
+      <nav class="nav-links" aria-label="Primary Navigation"><a href="flights.html" class="nav-link">Flights</a><a href="hotels.html" class="nav-link">Hotels</a><a href="packages.html" class="nav-link">Packages</a><a href="destinations.html" class="nav-link">Destinations</a></nav>
       <div class="nav-actions">
         <div class="currency-wrap">
-          <button
-            type="button"
-            id="currency-btn"
-            class="currency-btn"
-            aria-haspopup="listbox"
-            aria-expanded="false"
-            aria-controls="currency-menu"
-          >
-            PKR
-          </button>
+          <button type="button" id="currency-btn" class="currency-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="currency-menu">PKR</button>
           <div id="currency-menu" class="currency-menu" role="listbox" aria-label="Select currency" hidden>
-            <button type="button" class="currency-option is-selected" role="option" data-currency="PKR">PKR</button>
+            <button type="button" class="currency-option" role="option" data-currency="PKR">PKR</button>
             <button type="button" class="currency-option" role="option" data-currency="USD">USD</button>
           </div>
         </div>
-        <button type="button" id="signin-btn" class="btn btn-outline desktop-only-cta">Sign In</button>
-        <a href="#plan-trip" class="btn btn-gold desktop-only-cta">Plan Your Trip</a>
-        <button
-          type="button"
-          id="menu-btn"
-          class="menu-btn"
-          aria-expanded="false"
-          aria-controls="mobile-nav"
-          aria-label="Toggle navigation menu"
-        >
-          ☰
-        </button>
+        <a href="signin.html" id="account-btn" data-account class="btn btn-outline desktop-only-cta">Sign In / Join</a>
+        <a href="checkout.html" class="cart-link" aria-label="Cart">Cart<span id="cart-count">0</span></a>
+        <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">☰</button>
       </div>
     </div>
-
     <nav id="mobile-nav" class="mobile-nav glass-box" aria-label="Mobile Navigation" hidden>
-      <a href="#top" class="mobile-link">Home</a>
-      <a href="#flights" class="mobile-link">Flights</a>
-      <a href="#hotels" class="mobile-link">Hotels</a>
-      <a href="#umrah" class="mobile-link">Umrah</a>
-      <a href="#special-prices" class="mobile-link">Special Prices</a>
+      <a href="flights.html" class="mobile-link">Flights</a><a href="hotels.html" class="mobile-link">Hotels</a><a href="packages.html" class="mobile-link">Packages</a><a href="destinations.html" class="mobile-link">Destinations</a>
       <div class="mobile-actions">
-        <button type="button" id="mobile-signin-btn" class="btn btn-outline">Sign In</button>
-        <a href="#plan-trip" class="btn btn-gold">Plan Your Trip</a>
+        <a href="signin.html" data-account class="btn btn-outline">Sign In / Create Account</a>
       </div>
     </nav>
   </header>
-
-  <!-- HERO SECTION START -->
-  <main class="hero-section">
-    <section class="hero-shell">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <div class="hero-pill glass-light">
-            <span class="hero-star">★ 4.7</span>
-            <span class="hero-muted">from 1,800+ curated journeys</span>
-          </div>
-          <h1 class="hero-title">Plan Your<br />Whole Trip<br /><em>In One Place</em></h1>
-          <p class="hero-text">Book flights, hotels and transport together, with a day-by-day plan for your trip. Pick a ready package or build your own.</p>
-          <div class="hero-buttons">
-            <a href="#packages" class="hero-btn hero-btn-white">View Tour Packages</a>
-            <a href="#plan-trip" class="hero-btn glass-light">Plan Your Own Trip →</a>
-          </div>
-        </div>
-
-        <div class="hero-card glass-deep">
-          <div class="card-head">
-            <div>
-              <div class="card-eyebrow">Quick Trip Estimate</div>
-              <h3 class="card-title" id="hero-dest-title">Hunza Valley Sanctuary</h3>
-            </div>
-            <span class="card-status">● Available</span>
-          </div>
-
-          <div class="card-fields">
-            <div>
-              <label class="card-label" for="hero-dest">Destination</label>
-              <select id="hero-dest" class="glass-input">
-                <option value="359">Hunza Valley, Pakistan</option>
-                <option value="420">Skardu &amp; Deosai, Pakistan</option>
-                <option value="890">Cappadocia, Turkey</option>
-                <option value="760">Ubud &amp; Bali, Indonesia</option>
-                <option value="1450">Swiss Alps, Switzerland</option>
-                <option value="1290">Kyoto, Japan</option>
-                <option value="1180">Santorini, Greece</option>
-                <option value="680">Dubai Marina, UAE</option>
-              </select>
-            </div>
-            <div class="card-dates">
-              <div>
-                <label class="card-label" for="hero-in">Check-in</label>
-                <input type="date" id="hero-in" class="glass-input" value="2027-02-11" />
-              </div>
-              <div>
-                <label class="card-label" for="hero-out">Check-out</label>
-                <input type="date" id="hero-out" class="glass-input" value="2027-02-16" />
-              </div>
-            </div>
-            <div class="card-travellers glass-light">
-              <span>Travellers</span>
-              <div class="stepper">
-                <button type="button" class="step-btn glass-light" id="hero-minus" aria-label="Remove traveller">−</button>
-                <strong id="hero-count">2</strong>
-                <button type="button" class="step-btn glass-light" id="hero-plus" aria-label="Add traveller">+</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="card-total">
-            <div>
-              <span class="card-price" id="hero-price" data-price-usd="718">PKR 199,604</span>
-              <span class="hero-muted"> / 5 nights est.</span>
-            </div>
-            <span class="hero-muted card-guests" id="hero-guests">2 guests</span>
-          </div>
-
-          <a href="#plan-trip" class="hero-btn hero-btn-white card-reserve">Reserve This Trip</a>
+<main class="hero-section" id="top">
+  <section class="hero-shell">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-pill glass-light"><span class="hero-star">★ 4.7</span><span class="hero-muted">from 1,800+ curated journeys</span></div>
+        <h1 class="hero-title">Find Your<br />Next Journey<br /><em>In One Place</em></h1>
+        <p class="hero-text">Choose a destination, compare flights and hotels, or explore a ready-made tour package. Everything is organised around the places you want to visit.</p>
+        <div class="hero-buttons">
+          <a href="packages.html" class="hero-btn hero-btn-white">View Tour Packages</a>
+          <a href="destinations.html" class="hero-btn glass-light">Explore Destinations →</a>
         </div>
       </div>
-    </section>
-  </main>
-  <!-- HERO SECTION END -->
-    <!--  SPECIAL PRICES SECTION START ===== -->
-  <section id="special-prices" class="fares-section" aria-labelledby="special-prices-heading">
-    <!-- Section heading & eyebrow -->
-    <header class="fares-head">
-      <div class="card-eyebrow">Seasonal Fare Drops</div>
-      <h2 id="special-prices-heading" class="fares-title">
-        Find Special Prices To Favorite Destinations
-      </h2>
-    </header>
-
-    <!-- 3-column arch card grid (Istanbul, Dubai, Bangkok) -->
-    <div class="fares-grid">
-      <!-- Card 1: Istanbul -->
-      <article class="fare-card glass">
-        <div class="fare-media">
-          <img
-            src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=80"
-            alt="Blue Mosque and skyline of Istanbul at dusk"
-            loading="lazy"
-          />
+      <div class="hero-card glass-deep">
+        <div class="card-head">
+          <div><div class="card-eyebrow">Quick Trip Estimate</div><h3 class="card-title" id="hero-dest-title">Hunza Valley</h3></div>
+          <span class="card-status" id="hero-status">● Checking…</span>
         </div>
-        <p class="fare-route">Karachi – Istanbul</p>
-        <h3 class="fare-city">Istanbul</h3>
-        <p class="fare-meta">Economy Class · Round-trip</p>
-        <!-- data-price-usd ko aapka existing script.js PKR/USD mein convert karta hai -->
-        <div class="fare-price" data-price-usd="540">PKR 150,120</div>
-      </article>
-
-      <!-- Card 2: Dubai (highlighted border) -->
-      <article class="fare-card glass is-featured">
-        <div class="fare-media">
-          <img
-            src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80"
-            alt="Dubai skyline illuminated at night"
-            loading="lazy"
-          />
+        <div class="card-fields">
+          <div><label class="card-label" for="hero-dest">Destination</label><select id="hero-dest" class="glass-input"></select></div>
+          <div class="card-dates">
+            <div><label class="card-label" for="hero-in">Start date</label><input type="date" id="hero-in" class="glass-input" /></div>
+            <div><label class="card-label" for="hero-out">End date</label><input type="date" id="hero-out" class="glass-input" /></div>
+          </div>
+          <div><label class="card-label" for="hero-origin">Departing from</label><select id="hero-origin" class="glass-input"><option value="KHI">Karachi</option><option value="LHE">Lahore</option><option value="ISB">Islamabad</option></select></div>
+          <div><label class="card-label" for="hero-method">Booking preference</label><select id="hero-method" class="glass-input"><option value="separate">Book flight + hotel separately</option><option value="package">Explore tour packages</option></select></div>
+          <div class="card-travellers glass-light">
+            <span>Travellers</span>
+            <div class="stepper">
+              <button type="button" class="step-btn glass-light" id="hero-minus" aria-label="Remove traveller">−</button>
+              <strong id="hero-count">2</strong>
+              <button type="button" class="step-btn glass-light" id="hero-plus" aria-label="Add traveller">+</button>
+            </div>
+          </div>
         </div>
-        <p class="fare-route">Lahore – Dubai</p>
-        <h3 class="fare-city">Dubai</h3>
-        <p class="fare-meta">Business Class · One-way</p>
-        <div class="fare-price" data-price-usd="690">PKR 191,820</div>
-      </article>
-
-      <!-- Card 3: Bangkok -->
-      <article class="fare-card glass">
-        <div class="fare-media">
-          <img
-            src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=900&q=80"
-            alt="Golden temple architecture in Bangkok along the river"
-            loading="lazy"
-          />
+        <div class="card-total">
+          <div><span class="card-price" id="hero-price" data-price-usd="0">—</span><span class="hero-muted"> sample estimate</span></div>
+          <span class="hero-muted card-guests" id="hero-guests"></span>
         </div>
-        <p class="fare-route">Islamabad – Bangkok</p>
-        <h3 class="fare-city">Bangkok</h3>
-        <p class="fare-meta">Economy Class · One-way</p>
-        <div class="fare-price" data-price-usd="460">PKR 127,880</div>
-      </article>
+        <p class="hero-muted" id="hero-alt-wrap" hidden>No matching sample stay options for these dates. <button type="button" class="link-btn" id="hero-alt">Try another date</button></p>
+        <a href="flights.html" class="hero-btn hero-btn-white card-reserve" id="hero-reserve">Choose a flight</a>
+      </div>
     </div>
   </section>
-  <!-- SPECIAL PRICES SECTION END  -->
-  <!-- FOOTER SECTION START  -->
-  <footer id="footer" class="pro-footer" role="contentinfo">
+
+
+</main>
+
+<div class="page-wrap">
+  <section class="panel glass" aria-labelledby="features-title" style="margin-top:8px">
+    <h2 class="section-title" id="features-title">Everything for your trip, in one place</h2>
+    <div class="grid-cards">
+      <a class="feature-card glass" href="flights.html"><span class="feature-icon">✈</span><h3>Flights</h3><p>Compare routes, departure windows and journey details for your chosen destination.</p><span class="feature-link">Explore flights <span aria-hidden="true">→</span></span></a>
+      <a class="feature-card glass" href="hotels.html"><span class="feature-icon">🏨</span><h3>Hotels</h3><p>Explore stays and open each property for its facilities, location, room and stay details.</p><span class="feature-link">Explore hotels <span aria-hidden="true">→</span></span></a>
+      <a class="feature-card glass" href="packages.html"><span class="feature-icon">🧭</span><h3>Tour Packages</h3><p>Compare organised itineraries, accommodation, transport, inclusions and departure options.</p><span class="feature-link">Explore packages <span aria-hidden="true">→</span></span></a>
+      <a class="feature-card glass" href="destinations.html"><span class="feature-icon">🌍</span><h3>Destinations</h3><p>Discover places across Pakistan and worldwide, then explore matching flights, hotels and packages.</p><span class="feature-link">Explore destinations <span aria-hidden="true">→</span></span></a>
+    </div>
+  </section>
+
+  <section class="panel glass booking-path-section" aria-labelledby="booking-path-title">
+    <div class="card-eyebrow">Choose how to book</div><h2 class="section-title" id="booking-path-title">One destination. Two simple ways to travel.</h2>
+    <div class="booking-path-grid">
+      <a class="booking-path-card" href="flights.html"><span>01 · Separate booking</span><h3>Book flights and hotels</h3><p>Choose your destination, select a flight, then find a hotel that suits your dates and preferences.</p><b>Compare flights and stays →</b></a>
+      <a class="booking-path-card" href="packages.html"><span>02 · Organised journey</span><h3>Choose a tour package</h3><p>Explore ready-made packages and review their itinerary, duration, inclusions and departure details.</p><b>Browse tour packages →</b></a>
+    </div>
+  </section>
+
+  <section class="panel glass journey-section" aria-labelledby="how-title">
+    <div class="journey-heading"><div class="card-eyebrow">A clear booking journey</div><h2 class="section-title" id="how-title">How your trip comes together</h2><p>Start with one destination. Then choose the booking route that matches the way you want to travel.</p></div>
+    <div class="journey-steps">
+      <article class="journey-step"><span class="journey-number">01</span><div><h3>Choose a destination</h3><p>Select where you want to go, your departure city, travel dates and number of travellers.</p></div></article>
+      <article class="journey-step"><span class="journey-number">02</span><div><h3>Choose how to book</h3><p>Book a flight and hotel separately, or choose a ready-made tour package.</p></div></article>
+      <article class="journey-step"><span class="journey-number">03</span><div><h3>Review the details</h3><p>Open the details for each selected flight, hotel or package. Check what is included, dates and the estimated total.</p></div></article>
+      <article class="journey-step"><span class="journey-number">04</span><div><h3>Review your trip</h3><p>Add only the items you want to your trip, review them together and continue to the demo checkout.</p></div></article>
+    </div>
+  </section>
+
+  <section class="panel glass" aria-labelledby="dests-title">
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+      <h2 class="section-title" id="dests-title" style="margin:0">Popular destinations</h2>
+      <a class="btn btn-outline" href="destinations.html">All destinations →</a>
+    </div>
+    <div class="grid-cards" id="home-dests"></div>
+  </section>
+
+
+
+  <section class="panel glass faq" aria-labelledby="faq-title">
+    <h2 class="section-title" id="faq-title">Frequently asked questions</h2>
+    <details><summary>How do you know a flight or hotel is available?</summary><p>Availability is checked for the exact dates and time you pick. Items with no seats or rooms free on every night are removed from results, and the next free date is suggested.</p></details>
+    <details><summary>How can I book?</summary><p>Choose a destination, then compare flights and hotels separately or explore a ready-made tour package.</p></details>
+    <details><summary>Are prices shown in PKR or USD?</summary><p>Use the currency selector in the menu. Prices are stored in USD and converted to PKR at the displayed rate.</p></details>
+    <details><summary>Do I need an account?</summary><p>You can search freely. Sign in to checkout, keep your bookings and save trips to your dashboard.</p></details>
+  </section>
+<section class="traveller-reviews" aria-label="Traveller experiences">
+    <div class="reviews-heading">
+        <span>THE ROAM RESERVE EXPERIENCE</span>
+        <h2>Journeys Worth Sharing.</h2>
+        <p>Every journey has a story. Here's what travellers love about planning with us.</p>
+    </div>
+
+    <div class="reviews-marquee">
+        <div class="reviews-track">
+
+            <div class="review">
+                <span class="review-stars">★★★★★</span>
+                <p>"Planning my trip felt effortless. Everything was beautifully organised from start to finish."</p>
+                <span class="review-author">A Traveller's Experience</span>
+            </div>
+
+            <div class="review">
+                <span class="review-stars">★★★★★</span>
+                <p>"Finding the right destination and exploring stays has never felt this simple."</p>
+                <span class="review-author">A Traveller's Experience</span>
+            </div>
+
+            <div class="review">
+                <span class="review-stars">★★★★★</span>
+                <p>"One place for all my travel inspiration. A refreshingly smooth experience."</p>
+                <span class="review-author">A Traveller's Experience</span>
+            </div>
+
+            <div class="review">
+                <span class="review-stars">★★★★★</span>
+                <p>"The whole experience made organising my next getaway feel exciting and easy."</p>
+                <span class="review-author">A Traveller's Experience</span>
+            </div>
+
+            <!-- Duplicate for seamless animation -->
+
+            <div class="review" aria-hidden="true">
+                <span class="review-stars">★★★★★</span>
+                <p>"Planning my trip felt effortless. Everything was beautifully organised from start to finish."</p>
+                <span class="review-author">A Traveller's Experience</span>
+            </div>
+
+            <div class="review" aria-hidden="true">
+                <span class="review-stars">★★★★★</span>
+                <p>"Finding the right destination and exploring stays has never felt this simple."</p>
+                <span class="review-author">A Traveller's Experience</span>
+            </div>
+
+            <div class="review" aria-hidden="true">
+                <span class="review-stars">★★★★★</span>
+                <p>"One place for all my travel inspiration. A refreshingly smooth experience."</p>
+                <span class="review-author">A Traveller's Experience</span>
+            </div>
+
+            <div class="review" aria-hidden="true">
+                <span class="review-stars">★★★★★</span>
+                <p>"The whole experience made organising my next getaway feel exciting and easy."</p>
+                <span class="review-author">A Traveller's Experience</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+</div>
+
+
+<footer id="footer" class="pro-footer" role="contentinfo">
     <div class="pro-footer-shell glass-box">
-      <!-- Top Band: Brand Position + Newsletter CTA -->
       <div class="pro-footer-top">
         <div class="pro-brand-col">
-          <a href="#top" class="brand" aria-label="Roam Reserve Home">
-            <span class="brand-mark" aria-hidden="true">
-              <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-                <path d="M136 214 L256 108 L376 214" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
-                <rect x="222" y="184" width="68" height="76" rx="10" fill="#ffab45" />
-              </svg>
-            </span>
-            <span class="brand-text">
-              <span class="brand-name">roam</span>
-              <span class="brand-tag">RESERVE</span>
-            </span>
-          </a>
-          <p class="pro-brand-desc">
-            Full-service travel agency platform for flights, Umrah packages, stays, and custom day-by-day itineraries.
-          </p>
+          <a href="index.html" class="brand" aria-label="Roam Reserve Home"><span class="brand-mark" aria-hidden="true"><svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M136 214 L256 108 L376 214" fill="none" stroke="#ffffff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" /><rect x="222" y="184" width="68" height="76" rx="10" fill="#ffab45" /></svg></span><span class="brand-text"><span class="brand-name">roam</span><span class="brand-tag">RESERVE</span></span></a>
+          <p class="pro-brand-desc">A considered way to explore destinations, compare flights and hotels, and discover tour packages.</p>
         </div>
-
         <form id="footer-alert-form" class="pro-newsletter" aria-label="Seasonal fare updates">
           <label for="footer-email" class="pro-newsletter-label">Seasonal Fare Updates</label>
           <div class="pro-newsletter-bar">
-            <input
-              id="footer-email"
-              type="email"
-              required
-              placeholder="Enter email for route drops"
-              class="pro-newsletter-input"
-            />
+            <input id="footer-email" type="email" required placeholder="Enter email for fare drops" class="pro-newsletter-input" />
             <button type="submit" class="btn btn-gold pro-newsletter-btn">Subscribe</button>
           </div>
           <p id="footer-alert-status" class="pro-newsletter-status" role="status" aria-live="polite"></p>
         </form>
       </div>
-
-      <!-- Main Columns -->
       <div class="pro-footer-grid">
-        <div class="pro-col">
-          <h3 class="pro-col-title">Platform</h3>
-          <ul class="pro-links">
-            <li><a href="#top">Home</a></li>
-            <li><a href="#search-flights">Flights</a></li>
-            <li><a href="#special-prices">Special Prices</a></li>
-            <li><a href="#why-roam">Why Roam Reserve</a></li>
-          </ul>
-        </div>
-
-        <div class="pro-col">
-          <h3 class="pro-col-title">Destinations</h3>
-          <ul class="pro-links">
-            <li><a href="#hero">Hunza &amp; Skardu</a></li>
-            <li><a href="#special-prices">Istanbul &amp; Dubai</a></li>
-            <li><a href="#special-prices">Bangkok</a></li>
-            <li><a href="#umrah">Umrah &amp; Stays</a></li>
-          </ul>
-        </div>
-
-        <div class="pro-col">
-          <h3 class="pro-col-title">Support &amp; Legal</h3>
-          <ul class="pro-links">
-            <li><a href="#footer">Booking Terms</a></li>
-            <li><a href="#footer">Cancellation &amp; Shifts</a></li>
-            <li><a href="#footer">Privacy Policy</a></li>
-          </ul>
-        </div>
-
+        <div class="pro-col"><h3 class="pro-col-title">Platform</h3><ul class="pro-links"><li><a href="index.html">Home</a></li><li><a href="flights.html">Flights</a></li><li><a href="hotels.html">Hotels</a></li><li><a href="packages.html">Packages</a></li><li><a href="destinations.html">Destinations</a></li></ul></div>
+        <div class="pro-col"><h3 class="pro-col-title">Destinations</h3><ul class="pro-links"><li><a href="destinations.html">Pakistan</a></li><li><a href="destinations.html">Turkey</a></li><li><a href="destinations.html">United Arab Emirates</a></li><li><a href="destinations.html">Asia & Europe</a></li></ul></div>
+        <div class="pro-col"><h3 class="pro-col-title">Support & Legal</h3><ul class="pro-links"><li><a href="contact.html">Contact</a></li><li><a href="about.html">About</a></li><li><a href="index.html#faq">FAQ</a></li></ul></div>
         <div class="pro-col">
           <h3 class="pro-col-title">Agency Desk</h3>
           <ul class="pro-links pro-contact">
             <li>Karachi, Pakistan</li>
             <li><a href="mailto:concierge@roamreserve.demo">concierge@roamreserve.demo</a></li>
-            <li class="pro-rate-pill">
-              <span class="pro-dot" aria-hidden="true"></span>
-              <span id="footer-rate-label">1 USD = 278 PKR</span>
-            </li>
+            <li class="pro-rate-pill"><span class="pro-dot" aria-hidden="true"></span><span id="footer-rate-label">1 USD = 278 PKR</span></li>
           </ul>
         </div>
       </div>
-
-      <!-- Bottom Bar -->
       <div class="pro-footer-bottom">
-        <p class="pro-legal">© 2026 Roam Reserve. Fare estimates shown for planning.</p>
-        <p class="pro-author">
-          Designed &amp; developed by <a href="https://miaoxii.vercel.app" target="_blank" rel="noopener noreferrer">Miaoxii</a>
-        </p>
+        <p class="pro-legal">© 2026 Roam Reserve. Fare and stay prices are estimates until checkout.</p>
+        <p class="pro-author">Designed &amp; developed by <a href="https://miaoxii.vercel.app" rel="author noopener" target="_blank">Miaoxii</a></p>
       </div>
     </div>
   </footer>
-  <!-- FOOTER SECTION END  -->
 
-
-
-
-  <script src="./script.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages.js"></script>
 </body>
 </html>

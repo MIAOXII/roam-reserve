@@ -1,0 +1,19 @@
+<main class="page-main" id="dash-root">
+  <div class="page-hero">
+    <div class="card-eyebrow">My Account</div>
+    <h1>Hi <span id="dash-name"></span></h1>
+    <p><span id="dash-email"></span> · Manage your bookings and cart.</p>
+  </div>
+  <div class="grid-cards" style="grid-template-columns:repeat(auto-fill,minmax(180px,1fr));margin-top:18px">
+    <div class="feature-card glass"><span class="muted">Demo booking requests</span><strong style="font-size:28px" id="dash-stat-b">0</strong></div>
+    <div class="feature-card glass"><span class="muted">Saved trips</span><strong style="font-size:28px" id="dash-stat-t">0</strong></div>
+    <div class="feature-card glass"><span class="muted">Items in cart</span><strong style="font-size:28px" id="dash-stat-c">0</strong></div>
+  </div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin:18px 0">
+    <a class="btn btn-gold" href="checkout.html">Go to checkout</a>
+    <button type="button" class="btn btn-outline" data-logout>Sign out</button>
+  </div>
+  <h2 class="section-title" style="font-size:22px">My bookings</h2>
+  <div class="list" id="dash-bookings"></div>
+  
+</main>

@@ -1,0 +1,106 @@
+<main class="hero-section" id="top">
+  <section class="hero-shell">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-pill glass-light"><span class="hero-star">★ 4.7</span><span class="hero-muted">from 1,800+ curated journeys</span></div>
+        <h1 class="hero-title">Find Your<br />Next Journey<br /><em>In One Place</em></h1>
+        <p class="hero-text">Choose a destination, compare flights and hotels, or explore a ready-made tour package. Everything is organised around the places you want to visit.</p>
+        <div class="hero-buttons">
+          <a href="packages.html" class="hero-btn hero-btn-white">View Tour Packages</a>
+          <a href="destinations.html" class="hero-btn glass-light">Explore Destinations →</a>
+        </div>
+      </div>
+      <div class="hero-card glass-deep">
+        <div class="card-head">
+          <div><div class="card-eyebrow">Quick Trip Estimate</div><h3 class="card-title" id="hero-dest-title">Hunza Valley</h3></div>
+          <span class="card-status" id="hero-status">● Checking…</span>
+        </div>
+        <div class="card-fields">
+          <div><label class="card-label" for="hero-dest">Destination</label><select id="hero-dest" class="glass-input"></select></div>
+          <div class="card-dates">
+            <div><label class="card-label" for="hero-in">Start date</label><input type="date" id="hero-in" class="glass-input" /></div>
+            <div><label class="card-label" for="hero-out">End date</label><input type="date" id="hero-out" class="glass-input" /></div>
+          </div>
+          <div><label class="card-label" for="hero-origin">Departing from</label><select id="hero-origin" class="glass-input"><option value="KHI">Karachi</option><option value="LHE">Lahore</option><option value="ISB">Islamabad</option></select></div>
+          <div><label class="card-label" for="hero-method">Booking preference</label><select id="hero-method" class="glass-input"><option value="separate">Book flight + hotel separately</option><option value="package">Explore tour packages</option></select></div>
+          <div class="card-travellers glass-light">
+            <span>Travellers</span>
+            <div class="stepper">
+              <button type="button" class="step-btn glass-light" id="hero-minus" aria-label="Remove traveller">−</button>
+              <strong id="hero-count">2</strong>
+              <button type="button" class="step-btn glass-light" id="hero-plus" aria-label="Add traveller">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-total">
+          <div><span class="card-price" id="hero-price" data-price-usd="0">—</span><span class="hero-muted"> sample estimate</span></div>
+          <span class="hero-muted card-guests" id="hero-guests"></span>
+        </div>
+        <p class="hero-muted" id="hero-alt-wrap" hidden>No matching sample stay options for these dates. <button type="button" class="link-btn" id="hero-alt">Try another date</button></p>
+        <a href="flights.html" class="hero-btn hero-btn-white card-reserve" id="hero-reserve">Choose a flight</a>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<div class="page-wrap">
+  <section class="panel glass" aria-labelledby="features-title" style="margin-top:8px">
+    <h2 class="section-title" id="features-title">Everything for your trip, in one place</h2>
+    <div class="grid-cards">
+      <a class="feature-card glass" href="flights.html"><span class="feature-icon">✈</span><h3>Flights</h3><p>Compare routes, departure windows and journey details for your chosen destination.</p><span class="feature-link">Explore flights <span aria-hidden="true">→</span></span></a>
+      <a class="feature-card glass" href="hotels.html"><span class="feature-icon">🏨</span><h3>Hotels</h3><p>Explore stays and open each property for its facilities, location, room and stay details.</p><span class="feature-link">Explore hotels <span aria-hidden="true">→</span></span></a>
+      <a class="feature-card glass" href="packages.html"><span class="feature-icon">🧭</span><h3>Tour Packages</h3><p>Compare organised itineraries, accommodation, transport, inclusions and departure options.</p><span class="feature-link">Explore packages <span aria-hidden="true">→</span></span></a>
+      <a class="feature-card glass" href="destinations.html"><span class="feature-icon">🌍</span><h3>Destinations</h3><p>Discover places across Pakistan and worldwide, then explore matching flights, hotels and packages.</p><span class="feature-link">Explore destinations <span aria-hidden="true">→</span></span></a>
+    </div>
+  </section>
+
+  <section class="panel glass booking-path-section" aria-labelledby="booking-path-title">
+    <div class="card-eyebrow">Choose how to book</div><h2 class="section-title" id="booking-path-title">One destination. Two simple ways to travel.</h2>
+    <div class="booking-path-grid">
+      <a class="booking-path-card" href="flights.html"><span>01 · Separate booking</span><h3>Book flights and hotels</h3><p>Choose your destination, select a flight, then find a hotel that suits your dates and preferences.</p><b>Compare flights and stays →</b></a>
+      <a class="booking-path-card" href="packages.html"><span>02 · Organised journey</span><h3>Choose a tour package</h3><p>Explore ready-made packages and review their itinerary, duration, inclusions and departure details.</p><b>Browse tour packages →</b></a>
+    </div>
+  </section>
+
+  <section class="panel glass journey-section" aria-labelledby="how-title">
+    <div class="journey-heading"><div class="card-eyebrow">A clear booking journey</div><h2 class="section-title" id="how-title">How your trip comes together</h2><p>Start with one destination. Then choose the booking route that matches the way you want to travel.</p></div>
+    <div class="journey-steps">
+      <article class="journey-step"><span class="journey-number">01</span><div><h3>Choose a destination</h3><p>Select where you want to go, your departure city, travel dates and number of travellers.</p></div></article>
+      <article class="journey-step"><span class="journey-number">02</span><div><h3>Choose how to book</h3><p>Book a flight and hotel separately, or choose a ready-made tour package.</p></div></article>
+      <article class="journey-step"><span class="journey-number">03</span><div><h3>Review the details</h3><p>Open the details for each selected flight, hotel or package. Check what is included, dates and the estimated total.</p></div></article>
+      <article class="journey-step"><span class="journey-number">04</span><div><h3>Review your trip</h3><p>Add only the items you want to your trip, review them together and continue to the demo checkout.</p></div></article>
+    </div>
+  </section>
+
+  <section class="panel glass" aria-labelledby="dests-title">
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+      <h2 class="section-title" id="dests-title" style="margin:0">Popular destinations</h2>
+      <a class="btn btn-outline" href="destinations.html">All destinations →</a>
+    </div>
+    <div class="grid-cards" id="home-dests"></div>
+  </section>
+
+
+
+  <section class="panel glass faq" aria-labelledby="faq-title">
+    <h2 class="section-title" id="faq-title">Frequently asked questions</h2>
+    <details><summary>How do you know a flight or hotel is available?</summary><p>Availability is checked for the exact dates and time you pick. Items with no seats or rooms free on every night are removed from results, and the next free date is suggested.</p></details>
+    <details><summary>How can I book?</summary><p>Choose a destination, then compare flights and hotels separately or explore a ready-made tour package.</p></details>
+    <details><summary>Are prices shown in PKR or USD?</summary><p>Use the currency selector in the menu. Prices are stored in USD and converted to PKR at the displayed rate.</p></details>
+    <details><summary>Do I need an account?</summary><p>You can search freely. Sign in to checkout, keep your bookings and save trips to your dashboard.</p></details>
+  </section>
+
+  <section class="panel glass traveller-voices" aria-labelledby="voices-title">
+    <div class="card-eyebrow">Traveller highlights · sample preview</div>
+    <h2 class="section-title" id="voices-title">A little inspiration from the journey</h2>
+    <p class="voices-intro">A rotating preview of the kind of notes travellers can share. These are illustrative sample messages, not verified customer reviews.</p>
+    <div class="voices-layout voices-single">
+      <div class="traveller-review-list" id="traveller-review-list" aria-live="polite">
+        <article class="traveller-review"><span class="quote-mark">“</span><p>Everything felt easier when the hotel and flight details were together in one place.</p><strong>Sample traveller</strong><small>Hunza, Pakistan · Example note</small></article>
+      </div>
+      <div class="review-side-note"><span class="review-stars" aria-hidden="true">★★★★★</span><h3>Every journey has a story.</h3><p>Explore a destination, compare your options and make the journey your own.</p><a class="btn btn-gold" href="destinations.html">Explore destinations</a></div>
+    </div>
+  </section>
+</div>

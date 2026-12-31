@@ -1,0 +1,26 @@
+<main class="page-main">
+  <div class="page-hero">
+    <div class="card-eyebrow">Contact</div>
+    <h1>Send project feedback</h1>
+    <p>Share feedback about the Roam Reserve frontend concept. This form stores a local demo message in your current browser only; it does not send email.</p>
+  </div>
+  <div class="grid-2" style="margin-top:18px">
+    <section class="panel glass">
+      <form id="contact-form" novalidate>
+        <div class="form-grid" style="grid-template-columns:1fr">
+          <div class="field"><label for="c-name">Name</label><input type="text" id="c-name" required /></div>
+          <div class="field"><label for="c-email">Email</label><input type="email" id="c-email" required /></div>
+          <div class="field"><label for="c-topic">Topic</label><select id="c-topic"><option>Flights</option><option>Hotels</option><option>Packages</option><option>Booking change or cancellation</option><option>Other</option></select></div>
+          <div class="field"><label for="c-message">Message</label><textarea id="c-message" rows="5" required style="width:100%;border-radius:14px;padding:10px 12px;background:rgba(10,25,31,.6);border:1px solid rgba(255,255,255,.22);color:#fff;font:inherit"></textarea></div>
+        </div>
+        <button type="submit" class="btn btn-gold btn-lg" style="margin-top:14px">Send message</button>
+        <div class="form-msg" id="c-status"></div>
+      </form>
+    </section>
+    <section class="panel glass">
+      <h2 class="section-title" style="font-size:22px">About this form</h2>
+      <p>This is a frontend demonstration. Messages are saved only in this browser and are not delivered to an inbox.</p>
+      <p class="muted">Developer</p><p><a href="https://miaoxii.vercel.app" rel="author noopener" target="_blank">Miaoxii portfolio</a></p>
+    </section>
+  </div>
+</main>

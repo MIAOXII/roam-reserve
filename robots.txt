@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard.html
+Disallow: /checkout.html
+Disallow: /signin.html
+
+Sitemap: https://roamreserve.vercel.app/sitemap.xml

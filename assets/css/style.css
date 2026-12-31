@@ -1024,3 +1024,178 @@ input.glass-input { padding: 8px 6px; font-size: 12px; }
 
 
 /*  FOOTER END */
+
+
+/* Roam Reserve refinement pass — legibility, desktop cart and responsive glass cards */
+:root{--rr-text:#f8f5ee;--rr-muted:#e1e7e5}
+body{color:var(--rr-text)}
+p,.muted,.page-hero p,.feature-card p,.step p,.faq p{color:#e4e9e6}
+h1,h2,h3,h4,label,.nav-link,.brand-name,.brand-tag{ text-shadow:0 1px 12px rgba(0,0,0,.22)}
+.glass,.glass-box,.panel,.feature-card,.result-card,.day-card{backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.nav-actions{gap:12px}
+#cart-btn,.cart-btn,[data-cart-open]{min-height:44px;padding:11px 19px!important;display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;white-space:nowrap;font-size:13px;font-weight:800;letter-spacing:.02em;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.nav-bar{gap:clamp(12px,2vw,26px)}
+.nav-links{gap:clamp(10px,1.5vw,22px)}
+.nav-link{font-weight:700}
+.hotel-address{font-size:13px;font-weight:700;color:#f4c98f!important;margin:7px 0}
+.hotel-description{line-height:1.75;max-width:70ch}
+.hotel-detail-link{display:inline-flex;gap:8px;align-items:center;margin:13px 0 2px;color:#ffd49c;font-weight:800;text-decoration:none}
+.hotel-detail-link:hover{text-decoration:underline}
+.hotel-detail-grid{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:26px;align-items:stretch}
+.hotel-detail-visual{min-height:440px;border-radius:24px;background:linear-gradient(180deg,rgba(9,26,30,.05),rgba(9,26,30,.55)),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1100&q=85') center/cover}
+.hotel-detail-copy h2{font-family:'Playfair Display',serif;font-size:clamp(27px,4vw,42px);margin:12px 0}
+.hotel-detail-copy h3{margin:24px 0 10px}
+.hotel-rating{display:flex;gap:12px;align-items:center;margin:16px 0;color:#ffd49c}
+.hotel-rating span,.hotel-info-grid small,.hotel-book-panel small{color:#d7dfdc;font-size:12px}
+.hotel-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:20px 0}
+.hotel-info-grid>div{padding:13px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(255,255,255,.07);display:grid;gap:5px}
+.hotel-book-panel{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.hotel-book-panel>div{display:grid;gap:5px}.hotel-book-panel strong{font-size:24px;color:#ffd49c}
+.hotel-detail-actions{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.testimonial-window{overflow:hidden}
+.testimonial-track{display:flex;transition:transform .55s cubic-bezier(.2,.75,.25,1)}
+.testimonial-slide{flex:0 0 100%;padding:24px 26px;border-radius:18px;background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.16)}
+.testimonial-slide p{font-family:'Playfair Display',serif;font-size:clamp(19px,2.7vw,29px);line-height:1.45;max-width:760px}
+.testimonial-slide strong,.testimonial-slide small{display:block;margin-top:10px}.testimonial-slide small{color:#d6dfdb}
+.quote-mark{font-family:Georgia,serif;font-size:48px;color:#ffc27a;line-height:.7}
+.testimonial-controls{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:15px}
+#testimonial-count{font-size:12px;font-weight:800;letter-spacing:.12em;color:#e8d1b5}
+@media(max-width:760px){.hotel-detail-grid{grid-template-columns:1fr}.hotel-detail-visual{min-height:260px}.hotel-book-panel{align-items:flex-start;flex-direction:column}.nav-actions{gap:7px}#cart-btn,.cart-btn,[data-cart-open]{padding:9px 12px!important;font-size:12px}}
+@media(min-width:1100px){.nav-bar{padding-left:22px;padding-right:22px}.nav-actions{flex-shrink:0}.nav-links{flex:1;justify-content:center}}
+
+.cart-link{min-height:46px;padding:0 20px!important;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;background:linear-gradient(135deg,#eeb878,#c98749);color:#172a2d!important;font-weight:900;font-size:13px;letter-spacing:.03em;box-shadow:0 9px 24px rgba(0,0,0,.2);white-space:nowrap}
+#cart-count{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 5px;border-radius:50px;background:#17343a;color:#fff;font-size:11px}
+.cart-link:hover{transform:translateY(-1px);filter:brightness(1.06)}
+
+.package-description{line-height:1.7;color:#e4e9e6!important}
+.package-booking-meta{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;color:#f4c98f;font-size:12px;font-weight:700}
+.umrah-guide{margin-top:18px}.umrah-guide>p{max-width:850px;line-height:1.8}
+@media(prefers-reduced-motion:reduce){.testimonial-track{transition:none!important}.cart-link{transition:none!important}}
+
+/* Final polish: prevent browser-default link underlines across clickable cards and navigation. */
+a, a:hover, a:focus-visible { text-decoration: none; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #f3c58f; outline-offset: 3px; }
+.feature-card, .feature-card *, .booking-path-card, .booking-path-card *, .nav-link, .mobile-link, .pro-links a { text-decoration: none !important; }
+.feature-link { display: inline-flex; align-items: center; gap: 7px; border-top: 1px solid rgba(243,197,143,.22); width: 100%; }
+@media (max-width: 760px) { .booking-path-grid { grid-template-columns: 1fr; } .booking-path-card { padding: 19px; } }
+/* Theme-matched feature section text */
+#features-title,
+.feature-card h3,
+.feature-card .feature-link {
+    color: #f0c58b;
+}
+
+.feature-card:hover h3,
+.feature-card:hover .feature-link {
+    color: #ffe0b5;
+}
+
+/* TRAVELLER REVIEWS */
+
+.traveller-reviews {
+    width: 100%;
+    overflow: hidden;
+    padding: 75px 0 65px;
+    background: transparent;
+}
+
+.reviews-heading {
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 45px;
+}
+
+.reviews-heading > span {
+    color: var(--gold, #c9a879);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.reviews-heading h2 {
+    color: var(--text, #f5eee2);
+    font-size: clamp(28px, 4vw, 43px);
+    margin: 14px 0;
+    font-family: inherit;
+}
+
+.reviews-heading p {
+    color: var(--muted, #b9b1a5);
+    font-size: 14px;
+}
+
+.reviews-marquee {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.reviews-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: reviewsFlow 55s linear infinite;
+}
+
+.review {
+    width: 350px;
+    flex-shrink: 0;
+    padding: 0 35px;
+    text-align: center;
+    border-right: 1px solid rgba(201, 168, 121, 0.25);
+}
+
+.review-stars {
+    color: var(--gold, #c9a879);
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+.review p {
+    color: var(--text, #f5eee2);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 13px 0;
+}
+
+.review-author {
+    color: var(--muted, #b9b1a5);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+
+@keyframes reviewsFlow {
+    from {
+        transform: translateX(-50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+.reviews-marquee:hover .reviews-track {
+    animation-play-state: paused;
+}
+
+@media (max-width: 600px) {
+    .traveller-reviews {
+        padding: 55px 0;
+    }
+
+    .review {
+        width: 280px;
+        padding: 0 25px;
+    }
+
+    .reviews-heading p {
+        line-height: 1.7;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reviews-track {
+        animation: none;
+    }
+}

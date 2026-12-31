@@ -1,0 +1,15 @@
+{
+  "name": "Roam Reserve",
+  "short_name": "Roam",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#102b31",
+  "theme_color": "#102b31",
+  "icons": [
+    {
+      "src": "/assets/img/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

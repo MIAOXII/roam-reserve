@@ -1,0 +1,31 @@
+<main class="page-main" id="auth-root">
+  <div class="auth-card glass-deep" style="margin-top:20px">
+    <div id="auth-signed" class="is-hidden" style="text-align:center">
+      <h1 class="section-title">You're signed in</h1>
+      <p class="muted">Welcome, <strong id="auth-signed-name"></strong></p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px">
+        <a class="btn btn-gold" href="dashboard.html">Go to my trips</a>
+        <button type="button" class="btn btn-outline" id="signout-btn">Sign out</button>
+      </div>
+    </div>
+    <div id="auth-forms">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab is-on" id="tab-in" role="tab">Sign In</button>
+        <button type="button" class="tab" id="tab-up" role="tab">Create Account</button>
+      </div>
+      <form id="form-in" novalidate>
+        <div class="field" style="margin-bottom:12px"><label for="si-email">Email</label><input type="email" id="si-email" required autocomplete="email" /></div>
+        <div class="field" style="margin-bottom:12px"><label for="si-pass">Password</label><input type="password" id="si-pass" required autocomplete="current-password" /></div>
+        <button type="submit" class="btn btn-gold btn-block btn-lg">Sign In</button>
+        <div class="form-msg" id="si-msg"></div>
+      </form>
+      <form id="form-up" class="is-hidden" novalidate>
+        <div class="field" style="margin-bottom:12px"><label for="su-name">Full name</label><input type="text" id="su-name" required autocomplete="name" /></div>
+        <div class="field" style="margin-bottom:12px"><label for="su-email">Email</label><input type="email" id="su-email" required autocomplete="email" /></div>
+        <div class="field" style="margin-bottom:12px"><label for="su-pass">Password (8+ characters)</label><input type="password" id="su-pass" required minlength="8" autocomplete="new-password" /></div>
+        <button type="submit" class="btn btn-gold btn-block btn-lg">Create Account</button>
+        <div class="form-msg" id="su-msg"></div>
+      </form>
+    </div>
+  </div>
+</main>

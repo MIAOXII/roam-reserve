@@ -1,0 +1,23 @@
+<main class="page-main">
+  <div class="page-hero">
+    <div class="card-eyebrow">Flights</div>
+    <h1>Search flights that are free on your date</h1>
+    <p>Choose your route, date, time of day and number of passengers. Flights without enough seats are not shown.</p>
+  </div>
+  <form class="panel glass" id="flight-form" style="margin-top:18px">
+    <div class="form-grid">
+      <div class="field"><label for="f-from">From</label><select id="f-from"></select></div>
+      <div class="field"><label for="f-to">To</label><select id="f-to"></select></div>
+      <div class="field"><label for="f-date">Departure date</label><input type="date" id="f-date" required /></div>
+      <div class="field"><label for="f-slot">Time of day</label><select id="f-slot"></select></div>
+      <div class="field"><label for="f-pax">Passengers</label><input type="number" id="f-pax" min="1" max="9" value="1" /></div>
+      <button type="submit" class="btn btn-gold btn-lg">Search flights</button>
+    </div>
+  </form>
+  <div class="panel glass">
+    <div class="muted" style="margin-bottom:8px">Dates with flights (tap to switch)</div>
+    <div class="chips" id="f-strip"></div>
+  </div>
+  <h2 class="section-title" id="f-head" style="font-size:20px"></h2>
+  <div class="list" id="f-results"></div>
+</main>
